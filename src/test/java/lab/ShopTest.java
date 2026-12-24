@@ -47,7 +47,8 @@ class ShopTest extends BaseTest {
         click(ADD);
         visible(BADGE);
         click(REMOVE);
-        assertTrue(wait.until(d -> d.findElements(BADGE).isEmpty()));
+        Boolean gone = wait.until(d -> d.findElements(BADGE).isEmpty());
+        assertTrue(gone);
     }
 
     @Test
