@@ -18,7 +18,7 @@ class ShopTest extends BaseTest {
     @Test
     void tc01_validLogin() {
         login(USER, PASSWORD);
-        assertEquals("Products", visible(By.className("title")).getText());
+        assertEquals("Wrong", visible(By.className("title")).getText());
     }
 
     @ParameterizedTest
